@@ -17,6 +17,8 @@ const customerNav = [
   ["Our Story", "/about"],
 ];
 
+const brandLogo = "/images/omil-farms-logo.webp";
+
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const { cartCount } = useStore();
   const path = usePathname();
@@ -43,7 +45,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       </div>
       <header className="site-header">
         <Link className="brand" href={home}>
-          <span className="brand-mark">o</span><span>omil<span> farms</span></span><small>ESTD. 2020 · MEGHALAYA</small>
+          <img src={brandLogo} alt="Omil Farms" width={663} height={252} />
         </Link>
         <nav aria-label={customer ? "Storefront" : "Portal"}>
           {nav.map(([label, href]) => (
@@ -61,7 +63,10 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       </header>
       {children}
       <footer>
-        <div className="footer-logo">omil <i>farms</i><small>THE TASTE OF MEGHALAYA</small></div>
+        <div className="footer-logo">
+          <img src={brandLogo} alt="Omil Farms, O.H.R., established 2020" width={663} height={252} />
+          <small>THE TASTE OF MEGHALAYA</small>
+        </div>
         <p>Natural produce from farmer clusters across Meghalaya, thoughtfully shared with the world.</p>
         <div><Link href="/about">Our story</Link><Link href="/bulk-export">Trade with us</Link><Link href="/hamper-builder">Gift well</Link></div>
         <small>© 2026 Omil Farms · Shillong, Meghalaya</small>
