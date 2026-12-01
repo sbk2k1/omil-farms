@@ -130,7 +130,7 @@ export default function HamperBuilder() {
                 );
               })}</div>
               <div className="summary-total"><span>Packaging per hamper</span><b>{money(tier.cost)}</b><span>Estimated total</span><strong>{money(price * quantity)}</strong></div>
-              <button disabled={!chosen.length || selected.some(product => !product)} className="button gold" onClick={addHamper}>Add hamper to bag →</button>
+              <button disabled={!chosen.length || selected.some(product => !product)} className="button primary" onClick={addHamper}>Add hamper to bag →</button>
               <Link className="quote-button" href="/bulk-export?interest=3">Request corporate quote</Link>
             </aside>
           </section>

@@ -15,7 +15,7 @@ export default function Cart() {
       <main className="cart-page">
         <div className="page-heading"><h1>Your <em>bag.</em></h1></div>
         {!cart.length ? (
-          <div className="empty"><h2>{ready ? "Your bag is empty." : "Loading your bag…"}</h2>{ready && <Link className="button gold" href="/catalogue">Explore the collection</Link>}</div>
+          <div className="empty"><h2>{ready ? "Your bag is empty." : "Loading your bag…"}</h2>{ready && <Link className="button primary" href="/catalogue">Explore the collection</Link>}</div>
         ) : (
           <div className="cart-layout">
             <section className="cart-items" aria-label="Bag items">
@@ -39,7 +39,7 @@ export default function Cart() {
               <p><span>Subtotal</span><b>{money(total)}</b></p>
               <p><span>Demo delivery estimate</span><b>{shipping ? money(shipping) : "Free"}</b></p>
               <div><span>Total</span><strong>{money(total + shipping)}</strong></div>
-              {unavailableItems.length ? <p>Remove unavailable items to continue.</p> : <Link className="button gold" href="/checkout">Proceed to checkout →</Link>}
+              {unavailableItems.length ? <p>Remove unavailable items to continue.</p> : <Link className="button primary" href="/checkout">Proceed to checkout →</Link>}
               <small>Free domestic delivery from {money(demo.shipping.freeFrom)}</small>
             </aside>
           </div>

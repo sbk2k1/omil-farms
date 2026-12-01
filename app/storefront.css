@@ -1,0 +1,204 @@
+.root-bridge {
+  --root-stroke: max(1px, .017em);
+  position: relative;
+  display: inline-block;
+  width: 1em;
+  height: .52em;
+  flex: none;
+}
+
+.root-bridge span {
+  position: absolute;
+}
+
+.root-bridge-bank {
+  top: 4%;
+  width: 24%;
+  height: 89%;
+  border-bottom: var(--root-stroke) solid;
+}
+
+.root-bridge-bank.left {
+  left: 7%;
+  border-left: calc(var(--root-stroke) * 2) solid;
+  border-radius: 12% 0 0 78%;
+  transform: rotate(-18deg);
+}
+
+.root-bridge-bank.right {
+  right: 7%;
+  border-right: calc(var(--root-stroke) * 2) solid;
+  border-radius: 0 10% 75% 0;
+  transform: rotate(16deg);
+}
+
+.root-bridge-bank::before {
+  content: "";
+  position: absolute;
+  top: -13%;
+  width: 55%;
+  height: 57%;
+  border-bottom: var(--root-stroke) solid;
+  border-radius: inherit;
+}
+
+.root-bridge-bank.left::before {
+  right: 56%;
+  border-left: var(--root-stroke) solid;
+  transform: rotate(-25deg);
+}
+
+.root-bridge-bank.right::before {
+  left: 61%;
+  border-right: var(--root-stroke) solid;
+  transform: rotate(28deg);
+}
+
+.root-bridge-bank::after {
+  content: "";
+  position: absolute;
+  inset: 10% -2% 13%;
+  border-radius: inherit;
+  border: inherit;
+  border-bottom-width: var(--root-stroke);
+  transform: scaleX(-1);
+  opacity: .65;
+}
+
+.root-bridge-span { inset: 0; }
+
+.root-bridge-rail,
+.root-bridge-deck,
+.root-bridge-lower {
+  border-bottom: var(--root-stroke) solid;
+  border-radius: 0 0 48% 52% / 0 0 90% 86%;
+}
+
+.root-bridge-rail { inset: 9% 10% 51%; transform: rotate(-3deg); }
+.root-bridge-deck { inset: 15% 8% 35%; border-width: calc(var(--root-stroke) * 2); transform: rotate(-2deg); }
+.root-bridge-lower { inset: 31% 15% 12%; transform: rotate(3deg); }
+
+.root-bridge-weave {
+  inset: 20% 11% 34%;
+  background: repeating-linear-gradient(110deg, transparent 0 10%, currentColor 10% 12%, transparent 12% 15%);
+  clip-path: polygon(0 2%, 17% 34%, 36% 52%, 54% 53%, 77% 37%, 100% 0, 100% 32%, 77% 75%, 54% 100%, 36% 100%, 17% 80%, 0 34%);
+}
+
+.root-bridge-loader {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  min-height: 260px;
+  gap: 14px;
+  padding: 24px;
+  background: var(--paper);
+  color: var(--forest);
+  font: 12px var(--mono);
+}
+
+.root-bridge-loader .root-bridge { font-size: 144px; }
+.root-bridge-loader .root-bridge-span { animation: root-bridge-grow 2s ease-in-out infinite; }
+.route-loading .root-bridge-loader { min-height: 100svh; }
+
+@keyframes root-bridge-grow {
+  0% { clip-path: inset(0 100% 0 0); }
+  65%, 100% { clip-path: inset(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .root-bridge-loader .root-bridge-span { animation: none; }
+}
+
+@media (min-width: 801px) {
+  .home-page .hero { grid-template-columns: 49% 51%; min-height: 550px; }
+  .home-page .hero-copy { padding-block: clamp(48px, 4.3vw, 70px) clamp(42px, 4.2vw, 66px); }
+  .home-page .hero-proof { margin-top: 42px; }
+}
+
+.hero-landscape {
+  position: relative;
+  margin: 0;
+  min-height: 290px;
+  overflow: hidden;
+}
+
+.hero-landscape img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 52% 45%;
+}
+
+.hero-landscape::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--forest), transparent 30%), linear-gradient(0deg, rgba(7, 24, 18, .83), transparent 34%);
+}
+
+.hero-bridge-mark {
+  position: absolute;
+  z-index: 1;
+  top: clamp(22px, 4vw, 58px);
+  right: clamp(22px, 5vw, 72px);
+  display: grid;
+  place-items: center;
+  width: clamp(70px, 8vw, 116px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(255, 247, 237, .58);
+  border-radius: 50%;
+  background: rgba(14, 48, 39, .84);
+  color: var(--accent-text);
+  font-size: clamp(45px, 5.5vw, 78px);
+}
+
+.hero-landscape figcaption {
+  position: absolute;
+  z-index: 1;
+  bottom: clamp(20px, 3vw, 42px);
+  right: clamp(22px, 5vw, 72px);
+  color: var(--accent-text);
+  text-align: right;
+  font: 11px / 1.6 var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.hero-landscape figcaption span { display: block; font-size: 9px; }
+.home-page .hero-actions { flex-wrap: wrap; }
+.bridge-marquee { gap: clamp(12px, 2vw, 30px); }
+.bridge-marquee-details { display: contents; }
+.bridge-marquee .root-bridge { font-size: 35px; }
+.home-featured { scroll-margin-top: 20px; }
+.home-featured .intro { padding-block: clamp(40px, 4vw, 60px) 26px; }
+.home-featured .product-image { height: clamp(160px, 21vw, 300px); }
+.honey-collection-card .product-info p { display: block; line-height: 1.5; }
+.honey-collection-card:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+
+@media (max-width: 800px) {
+  .home-page .hero-copy { padding-block: 42px 32px; }
+  .home-page .hero h1 { font-size: clamp(36px, 11vw, 55px); }
+  .home-page .hero-actions { margin-top: 22px; }
+  .home-page .hero-actions .button { padding-inline: 12px; font-size: 11px; }
+  .home-page .hero-actions .primary { padding-inline-end: 28px; }
+  .home-page .hero-actions .ghost span { margin-left: 8px; }
+  .home-page .hero-proof { margin-top: 28px; }
+
+  .hero-landscape::after {
+    background: linear-gradient(180deg, var(--forest), transparent 23%), linear-gradient(0deg, rgba(7, 24, 18, .83), transparent 42%);
+  }
+
+  .bridge-marquee {
+    justify-content: center;
+    padding-inline: 12px;
+    font-size: 9px;
+  }
+
+  .bridge-marquee .root-bridge { font-size: 29px; }
+}
+
+@media (max-width: 600px) {
+  .bridge-marquee-details { display: none; }
+}

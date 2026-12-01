@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import "./catalogue-photos.css";
 import "./workflows.css";
+import "./storefront.css";
 import { StoreProvider } from "@/components/store-provider";
 
 export const metadata: Metadata = {

@@ -26,7 +26,7 @@ type Store = DemoState & {
 };
 
 const storageKey = "omil-demo-v1";
-const catalogueVersion = 1;
+const catalogueVersion = 2;
 const seed: DemoState = {
   catalogueVersion,
   cart: [],
@@ -52,10 +52,15 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const saved = localStorage.getItem(storageKey);
       if (saved) {
         const savedState: DemoState = JSON.parse(saved);
-        if (savedState.catalogueVersion === undefined) {
-          const newProducts = seed.products.filter(product => product.id === "patterned-khasi-shawl"
-            && !savedState.products.some(savedProduct => savedProduct.id === product.id));
-          setState({ ...savedState, catalogueVersion, products: [...savedState.products, ...newProducts] });
+        const shawl = seed.products.find(product => product.id === "patterned-khasi-shawl");
+        if (shawl && (savedState.catalogueVersion ?? 0) < catalogueVersion) {
+          const products = savedState.products.map(product =>
+            product.id === shawl.id && product.name === "Patterned Khasi Shawl" ? { ...product, name: shawl.name } : product,
+          );
+          if (savedState.catalogueVersion === undefined && !products.some(product => product.id === shawl.id)) {
+            products.push(shawl);
+          }
+          setState({ ...savedState, catalogueVersion, products });
         } else {
           setState(savedState);
         }

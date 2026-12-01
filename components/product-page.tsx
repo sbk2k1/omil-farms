@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { collections } from "@/lib/omil";
 import { ProductDetails } from "./product-details";
+import { RootBridgeLoader } from "./root-bridge";
 import { SiteShell } from "./site-shell";
 import { useStore } from "./store-provider";
 
@@ -20,7 +21,7 @@ export function ProductPage({ id }: { id: string }) {
         </nav>
         {product ? (
           <section className="product-detail"><ProductDetails key={product.id} product={product} /></section>
-        ) : <p role="status">{ready ? "This listing is unavailable." : "Loading product…"}</p>}
+        ) : ready ? <p role="status">This listing is unavailable.</p> : <RootBridgeLoader label="Loading product…" />}
       </main>
     </SiteShell>
   );

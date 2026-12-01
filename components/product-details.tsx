@@ -28,8 +28,8 @@ export function ProductDetails({ product, quick = false, onAdd }: { product: Pro
           <div><dt>Suggested uses</dt><dd>{product.uses}</dd></div>
           {product.shelfLife && <div><dt>Shelf life</dt><dd>{product.shelfLife}</dd></div>}
         </dl>
-        {product.trade ? <Link className="button gold" href={tradeInquiry(product)}>Request a trade quote →</Link> : product.stock === "By inquiry" ? (
-          <a className="button gold" href={whatsappProductInquiry(product)}>Ask about price and availability</a>
+        {product.trade ? <Link className="button primary" href={tradeInquiry(product)}>Request a trade quote →</Link> : product.stock === "By inquiry" ? (
+          <a className="button primary" href={whatsappProductInquiry(product)}>Ask about price and availability</a>
         ) : (
           <>
             <fieldset className="product-packs">
@@ -47,7 +47,7 @@ export function ProductDetails({ product, quick = false, onAdd }: { product: Pro
                 {pack && <strong>{money(pack[1])}</strong>}
                 {perKilo !== null && <small>{money(perKilo)} / kg</small>}
               </div>
-              <button className="button gold" type="button" disabled={!pack || !canBuy(product)} onClick={() => {
+              <button className="button primary" type="button" disabled={!pack || !canBuy(product)} onClick={() => {
                 if (!pack) return;
                 add({
                   id: `${product.id}-${pack[0]}`, productId: product.id, name: product.name,

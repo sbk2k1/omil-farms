@@ -30,7 +30,7 @@ export function Dashboard({ collaborator = false, catalogue = false, analytics =
           </div>
           {!catalogue && !analytics && (
             <div className="action-group"><Link className="button outline" href={`${home}/analytics`}>View analytics</Link>
-              <Link className="button gold" href={`${home}/catalogue`}>Manage catalogue</Link></div>
+              <Link className="button primary" href={`${home}/catalogue`}>Manage catalogue</Link></div>
           )}
         </section>
         {catalogue ? <CatalogueManager portal={portal} /> : analytics ? <Analytics portal={portal} /> : collaborator ? <CollaboratorOverview /> : <AdminOverview />}

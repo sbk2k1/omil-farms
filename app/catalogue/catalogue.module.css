@@ -22,8 +22,6 @@
   margin: 18px 0 25px;
 }
 
-.cataloguePage :global(.catalogue-hero h1 em) { color: #f0b94e; }
-
 .cataloguePage :global(.catalogue-hero p) {
   color: #d6e0d4;
   font-size: 16px;
@@ -39,10 +37,10 @@
 
 .cataloguePage :global(.catalogue-hero-note) {
   align-items: center;
-  background: #e5a82f;
+  background: var(--pattern-ring);
   border-radius: 50%;
   bottom: clamp(20px, 4vw, 65px);
-  color: #10382d;
+  color: var(--accent-text);
   display: flex;
   flex-direction: column;
   height: 132px;
@@ -60,14 +58,12 @@
 
 .cataloguePage :global(.origin-strip) {
   align-items: center;
-  background: #e5a82f;
-  color: #13382e;
   display: flex;
   font: 10px var(--mono);
   gap: clamp(16px, 3.2vw, 54px);
   justify-content: center;
   letter-spacing: .11em;
-  min-height: 54px;
+  min-height: 56px;
   overflow: hidden;
   padding: 0 20px;
   white-space: nowrap;
@@ -89,7 +85,6 @@
   margin: 12px 0 0;
 }
 
-.cataloguePage :global(.catalogue-intro h2 em) { color: var(--gold); }
 .cataloguePage :global(.catalogue-intro p) { color: #657067; line-height: 1.7; margin: 0; max-width: 360px; }
 
 .cataloguePage :global(.catalogue-tools) {
@@ -101,7 +96,7 @@
 }
 
 .cataloguePage :global(.search) { border-color: #c9c1b1; width: min(460px, 100%); }
-.cataloguePage :global(.search:focus-within) { border-color: var(--forest); box-shadow: 3px 3px 0 var(--gold-pale); }
+.cataloguePage :global(.search:focus-within) { border-color: var(--forest); box-shadow: 3px 3px 0 var(--accent-pale); }
 .cataloguePage :global(.sort-select) { align-items: center; display: flex; gap: 9px; margin-left: auto; }
 .cataloguePage :global(.sort-select > span) { color: #69736a; font: 10px var(--mono); text-transform: uppercase; }
 .cataloguePage :global(.sort-select select) { appearance: none; background: transparent; border: 0; border-bottom: 1px solid var(--forest); color: var(--forest); cursor: pointer; font: 600 11px var(--sans); outline: 0; padding: 6px 20px 6px 0; }
@@ -127,14 +122,14 @@
 .cataloguePage :global(.product-card:hover) { box-shadow: 0 12px 25px rgba(34, 53, 41, .11); transform: translateY(-6px); }
 .cataloguePage :global(.product-image) { height: clamp(220px, 23vw, 330px); }
 .cataloguePage :global(.product-image button) { background: var(--forest); color: white; transition: transform .2s ease, background .2s ease; }
-.cataloguePage :global(.product-card:hover .product-image button) { background: var(--gold); color: var(--forest); transform: rotate(45deg); }
+.cataloguePage :global(.product-card:hover .product-image button) { background: var(--accent); color: var(--accent-text); transform: rotate(45deg); }
 
 .cataloguePage :global(.active-filters) { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 16px; }
 .cataloguePage :global(.active-filters button) { background: #e6ebdf; border: 1px solid #c7d2c0; color: var(--forest); font: 10px var(--mono); padding: 7px 9px; }
 .cataloguePage :global(.active-filters button span) { font-size: 14px; margin-left: 6px; vertical-align: -1px; }
 
 .cataloguePage :global(.catalogue-empty) { background: #f1ebdd; min-height: 360px; padding: 70px 25px; text-align: center; }
-.cataloguePage :global(.catalogue-empty > span) { color: var(--gold); font-size: 24px; }
+.cataloguePage :global(.catalogue-empty > span) { color: var(--accent); font-size: 24px; }
 .cataloguePage :global(.catalogue-empty h3) { font: 500 34px var(--serif); margin: 13px 0 8px; }
 .cataloguePage :global(.catalogue-empty p) { color: #657067; margin: 0 auto 22px; max-width: 310px; }
 

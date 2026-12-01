@@ -35,7 +35,7 @@ export default function Checkout() {
           <p>{money(orderTotal(order))} including delivery. Your request is saved in this browser.</p>
           <p>Open WhatsApp to review the prepared order message and send it to Omil Farms.</p>
           <div className="action-group confirmation-actions">
-            <a href={whatsappOrderLink(order)} target="_blank" rel="noopener noreferrer" className="button gold">Continue to WhatsApp ↗</a>
+            <a href={whatsappOrderLink(order)} target="_blank" rel="noopener noreferrer" className="button primary">Continue to WhatsApp ↗</a>
             <Link href="/profile" className="button outline">View your orders</Link>
           </div>
         </main>
@@ -45,7 +45,7 @@ export default function Checkout() {
           {!ready || !cart.length || unavailableItems.length ? (
             <div className="empty">
               <h2>{!ready ? "Loading your bag…" : unavailableItems.length ? "Some items in your bag are unavailable." : "Your bag is empty."}</h2>
-              {ready && <Link href={unavailableItems.length ? "/cart" : "/catalogue"} className="button gold">{unavailableItems.length ? "Review your bag" : "Browse the catalogue"}</Link>}
+              {ready && <Link href={unavailableItems.length ? "/cart" : "/catalogue"} className="button primary">{unavailableItems.length ? "Review your bag" : "Browse the catalogue"}</Link>}
             </div>
           ) : (
             <div className="checkout-layout">
@@ -72,7 +72,7 @@ export default function Checkout() {
                   <label className="gst"><input type="checkbox" checked={needsGst} onChange={event => setNeedsGst(event.target.checked)} /> I’d like a GST invoice</label>
                   {needsGst && <label>GSTIN<input name="gst" required maxLength={15} /></label>}
                 </section>
-                <button className="button gold" type="submit">Create order request · {money(total + shipping)}</button>
+                <button className="button primary" type="submit">Create order request · {money(total + shipping)}</button>
               </form>
               <aside className="checkout-summary">
                 <small>YOUR BAG</small>

@@ -109,7 +109,7 @@ export function CatalogueView({ collection }: { collection?: keyof typeof collec
 
           <div className="catalogue-results">
             {specials.length > 0 && <div className="active-filters">{specials.map(id => <button key={id} onClick={() => toggleSpecial(id)}>{specialFinds.find(filter => filter.id === id)?.label} <span>×</span></button>)}</div>}
-            {list.length ? <div className="product-grid catalogue-grid">{list.map(product => <ProductCard product={product} key={product.id} />)}</div> : <div className="catalogue-empty"><span>✦</span><h3>No discoveries match just yet.</h3><p>Try a broader search or clear a filter to keep exploring.</p><button className="button gold" onClick={clearFilters}>Clear filters</button></div>}
+            {list.length ? <div className="product-grid catalogue-grid">{list.map(product => <ProductCard product={product} key={product.id} />)}</div> : <div className="catalogue-empty"><span>✦</span><h3>No discoveries match just yet.</h3><p>Try a broader search or clear a filter to keep exploring.</p><button className="button primary" onClick={clearFilters}>Clear filters</button></div>}
           </div>
         </section>
       </main>

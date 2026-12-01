@@ -7,7 +7,7 @@
 
 .role-switch a:last-child { border-right: 0; }
 .role-switch a:hover { color: #fff; }
-.role-switch a.selected { background: var(--gold); color: var(--deep); font-weight: 700; }
+.role-switch a.selected { font-weight: 700; }
 .role-switch a:focus-visible { outline-offset: -3px; }
 .site-header nav { margin-left: 0; }
 .site-header .account-link { font-size: 12px; }
@@ -67,7 +67,7 @@
 .action-group { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .workspace .kpis { gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .workspace .kpis > div { border: 1px solid var(--line); border-top: 3px solid #a5b29b; min-height: 112px; overflow-wrap: anywhere; }
-.workspace .kpis > div:first-child { border-top-color: var(--gold); }
+.workspace .kpis > div:first-child { border-top-color: var(--accent); }
 .workspace .kpis span { font-size: 12px; color: #536057; }
 .workspace-columns { display: grid; gap: 18px; margin-top: 22px; }
 .workspace-stack { display: grid; gap: 18px; align-content: start; min-width: 0; }
@@ -123,7 +123,7 @@
 .listing-product small { display: block; margin-top: 4px; color: #566258; }
 .listing-status { white-space: nowrap; width: max-content; font-size: 11px; font-weight: 600; padding: 4px 7px; border-radius: 3px; }
 .listing-status.live { background: #e3ecde; color: #2d5038; }
-.listing-status.review { background: #f5e3bb; color: #674517; }
+.listing-status.review { background: var(--accent-pale); color: var(--accent); }
 .workspace-link { width: fit-content; border: 0; padding: 0; background: transparent; color: var(--forest); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
 .workspace-link.danger, .unavailable-item { color: #8d362f; }
 
@@ -144,7 +144,7 @@
 .bar-row > div:first-child { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
 .bar-track { background: #e6ebdf; height: 12px; }
 .bar-track span { display: block; height: 100%; background: var(--forest); }
-.bar-row:nth-of-type(even) .bar-track span { background: #aa7724; }
+.bar-row:nth-of-type(even) .bar-track span { background: var(--houndstooth) left center / 48px repeat var(--accent); }
 
 .confirmation-actions { justify-content: center; margin-top: 20px; }
 .trade-interests { padding: 0; margin: 0; border: 0; min-width: 0; }

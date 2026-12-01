@@ -29,7 +29,7 @@ export function CatalogueManager({ portal }: { portal: Portal }) {
           <option value="">All statuses</option>
           {listingStatuses.map(value => <option key={value}>{value}</option>)}
         </select></label>
-        <button className="button gold" type="button" disabled={!ready} onClick={() => { setNotice(""); setEditing("new"); }}>+ Add product</button>
+        <button className="button primary" type="button" disabled={!ready} onClick={() => { setNotice(""); setEditing("new"); }}>+ Add product</button>
       </div>
       {notice && <p className="save-notice" role="status">{notice}</p>}
       {editing && (
@@ -178,7 +178,7 @@ function ProductEditor({ product, portal, categories, onSave, onCancel, onDelete
         <label className="editor-check"><input type="checkbox" name="hamper" defaultChecked={product?.hamper} disabled={!hasPackPrices} /> Eligible for custom hampers</label>
         {error && <p role="alert">{error}</p>}
         <div className="action-group">
-          <button className="button gold" type="submit">{!admin && product?.status !== "Active" ? "Submit for review" : "Save product"}</button>
+          <button className="button primary" type="submit">{!admin && product?.status !== "Active" ? "Submit for review" : "Save product"}</button>
           {product?.status === "Active" && <Link className="button outline" href={`/catalogue/products/${product.id}`}>View listing</Link>}
           {onDelete && <button type="button" className="workspace-link danger" onClick={onDelete}>Delete product</button>}
         </div>

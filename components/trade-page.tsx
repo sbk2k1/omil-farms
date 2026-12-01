@@ -54,7 +54,7 @@ export function TradePage({ interest, product }: { interest: number; product: st
               <div className="form-row"><label>Company<input name="company" placeholder="Company name" /></label><label>Estimated quantity<input name="quantity" placeholder="e.g. 500 kg / 200 hampers" /></label></div>
               <label>Tell us a little more<textarea name="notes" defaultValue={product} placeholder="Products, destination, timeline…" /></label>
               {error && <p role="alert">{error}</p>}
-              <button className="button gold" type="submit" disabled={!ready}>Save trade request →</button>
+              <button className="button primary" type="submit" disabled={!ready}>Save trade request →</button>
               <small>Demo requests are saved in this browser.</small>
             </>}
           </form>
