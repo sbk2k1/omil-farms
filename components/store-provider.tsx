@@ -8,7 +8,7 @@ import {
   type CartItem, type Order, type Portal, type Product, type Quote,
 } from "@/lib/omil";
 
-type DemoState = { cart: CartItem[]; products: Product[]; orders: Order[]; quotes: Quote[] };
+type DemoState = { cart: CartItem[]; products: Product[]; orders: Order[]; quotes: Quote[]; catalogueVersion: number };
 type Store = DemoState & {
   ready: boolean;
   publicProducts: Product[];
@@ -26,7 +26,9 @@ type Store = DemoState & {
 };
 
 const storageKey = "omil-demo-v1";
+const catalogueVersion = 1;
 const seed: DemoState = {
+  catalogueVersion,
   cart: [],
   products: catalogue.map(product => ({
     ...product,
@@ -49,7 +51,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     try {
       const saved = localStorage.getItem(storageKey);
       if (saved) {
-        setState(JSON.parse(saved));
+        const savedState: DemoState = JSON.parse(saved);
+        if (savedState.catalogueVersion === undefined) {
+          const newProducts = seed.products.filter(product => product.id === "patterned-khasi-shawl"
+            && !savedState.products.some(savedProduct => savedProduct.id === product.id));
+          setState({ ...savedState, catalogueVersion, products: [...savedState.products, ...newProducts] });
+        } else {
+          setState(savedState);
+        }
       } else {
         const legacyCart = localStorage.getItem("omil-cart");
         if (legacyCart) setState({ ...seed, cart: JSON.parse(legacyCart) });

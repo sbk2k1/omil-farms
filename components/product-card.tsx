@@ -8,6 +8,9 @@ import { ProductModal } from "./product-modal";
 export function ProductCard({ product, compact = false }: { product: Product; compact?: boolean }) {
   const [open, setOpen] = useState(false);
   const href = `/catalogue/products/${product.id}`;
+  const priceLabel = product.stock === "By inquiry" && !product.trade
+    ? "Price on inquiry"
+    : product.price ? `From ${money(product.price)}` : product.trade === "export" ? "Export RFQ" : "Bulk RFQ";
   return (
     <>
       <article className={`product-card ${compact ? "compact" : ""}`}>
@@ -22,8 +25,8 @@ export function ProductCard({ product, compact = false }: { product: Product; co
           <small>{product.category} · {product.origin}</small>
           <h3><Link href={href}>{product.name}</Link></h3>
           <p>{product.seller}</p>
-          <strong>{product.price ? `From ${money(product.price)}` : product.trade === "export" ? "Export RFQ" : "Bulk RFQ"}</strong>
-          {!canBuy(product) && !product.trade && <small className="product-stock">{product.stock}</small>}
+          <strong>{priceLabel}</strong>
+          {!canBuy(product) && !product.trade && product.stock !== "By inquiry" && <small className="product-stock">{product.stock}</small>}
         </div>
       </article>
       {open && <ProductModal product={product} onClose={() => setOpen(false)} />}

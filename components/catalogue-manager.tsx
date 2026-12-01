@@ -66,7 +66,7 @@ export function CatalogueManager({ portal }: { portal: Portal }) {
                 </div>
                 <span className={`listing-status ${product.status === "Active" ? "live" : "review"}`}>{product.status}</span>
                 <span>{product.stock}</span>
-                <strong>{product.trade ? "RFQ" : money(product.price)}</strong>
+                <strong>{product.trade ? "RFQ" : product.stock === "By inquiry" ? "On inquiry" : money(product.price)}</strong>
                 <button className="workspace-link" type="button" disabled={!ready} aria-label={`Edit ${product.name}`}
                   onClick={() => { setNotice(""); setEditing(product); }}>Edit</button>
               </article>
@@ -86,13 +86,15 @@ function ProductEditor({ product, portal, categories, onSave, onCancel, onDelete
   onCancel: () => void;
   onDelete?: () => void;
 }) {
-  const [packs, setPacks] = useState(product && !product.trade
+  const [packs, setPacks] = useState(product && !product.trade && product.packs.length
     ? product.packs.map(([size, price]) => ({ size, price: String(price) }))
     : [{ size: "", price: "" }]);
   const [trade, setTrade] = useState<Product["trade"]>(product?.trade);
+  const [stock, setStock] = useState<Product["stock"]>(product?.trade ? "In stock" : product?.stock ?? "In stock");
   const [error, setError] = useState("");
   const editor = useRef<HTMLElement>(null);
   const admin = portal === "admin";
+  const hasPackPrices = !trade && stock !== "By inquiry";
 
   useEffect(() => {
     editor.current?.scrollIntoView({ block: "start" });
@@ -103,12 +105,12 @@ function ProductEditor({ product, portal, categories, onSave, onCancel, onDelete
     event.preventDefault();
     const form = new FormData(event.currentTarget);
     const value = (name: string) => String(form.get(name) ?? "").trim();
-    const variants: Product["packs"] = trade ? [] : packs.map(pack => [pack.size.trim(), Number(pack.price)]);
+    const variants: Product["packs"] = hasPackPrices ? packs.map(pack => [pack.size.trim(), Number(pack.price)]) : [];
     if (!value("name") || !value("category") || !value("origin") || !value("description")) {
       setError("Enter a product name, category, origin and origin story.");
       return;
     }
-    if (!trade && (variants.some(([size, price]) => !size || !Number.isFinite(price) || price <= 0)
+    if (hasPackPrices && (variants.some(([size, price]) => !size || !Number.isFinite(price) || price <= 0)
       || new Set(variants.map(([size]) => size.toLowerCase())).size !== variants.length)) {
       setError("Enter a unique pack size and a positive price for each variant.");
       return;
@@ -123,14 +125,14 @@ function ProductEditor({ product, portal, categories, onSave, onCancel, onDelete
       id: product?.id ?? newReference("sku").toLowerCase(),
       name: value("name"), category: value("category"), origin: value("origin"),
       description: value("description"), uses: value("uses"), shelfLife: value("shelfLife"),
-      price: trade ? 0 : Math.min(...variants.map(([, price]) => price)),
+      price: hasPackPrices ? Math.min(...variants.map(([, price]) => price)) : 0,
       packs: variants, trade,
-      stock: trade ? "By inquiry" : value("stock") as Product["stock"],
+      stock: trade ? "By inquiry" : stock,
       status: admin ? value("status") as Product["status"] : product?.status ?? "Pending review",
       seller: admin ? value("seller") : collaboratorAccount,
       image: image || placeholderImage,
       badges: value("badges").split(",").map(badge => badge.trim()).filter(Boolean),
-      hamper: !trade && form.has("hamper"),
+      hamper: hasPackPrices && form.has("hamper"),
     });
   }
 
@@ -148,8 +150,8 @@ function ProductEditor({ product, portal, categories, onSave, onCancel, onDelete
           <label>Shelf life<input name="shelfLife" defaultValue={product?.shelfLife} /></label>
           <label>Suggested uses<input name="uses" defaultValue={product?.uses} /></label>
           <label>Trade availability<select value={trade ?? ""} onChange={event => setTrade((event.target.value || undefined) as Product["trade"])}><option value="">Retail</option><option value="domestic">Domestic inquiry</option><option value="export">Export inquiry</option></select></label>
-          <label>Stock<select name="stock" defaultValue={product?.trade ? "In stock" : product?.stock ?? "In stock"} disabled={Boolean(trade)}>
-            {stockOptions.filter(option => option !== "By inquiry").map(option => <option key={option}>{option}</option>)}
+          <label>Stock<select value={stock} onChange={event => setStock(event.target.value as Product["stock"])} disabled={Boolean(trade)}>
+            {stockOptions.map(option => <option key={option}>{option}</option>)}
           </select></label>
           {admin && <>
             <label>Seller<select name="seller" defaultValue={product?.seller ?? omilSeller}>
@@ -160,7 +162,7 @@ function ProductEditor({ product, portal, categories, onSave, onCancel, onDelete
           <label className="editor-full">Origin story<textarea name="description" rows={3} defaultValue={product?.description} required /></label>
           <label className="editor-full">Badges (separated by commas)<input name="badges" defaultValue={product?.badges.join(", ")} /></label>
         </div>
-        {!trade && (
+        {hasPackPrices && (
           <fieldset className="editor-packs">
             <legend>Pack variants</legend>
             {packs.map((pack, index) => (
@@ -173,7 +175,7 @@ function ProductEditor({ product, portal, categories, onSave, onCancel, onDelete
             <button type="button" className="workspace-link" onClick={() => setPacks(current => [...current, { size: "", price: "" }])}>+ Add pack size</button>
           </fieldset>
         )}
-        <label className="editor-check"><input type="checkbox" name="hamper" defaultChecked={product?.hamper} disabled={Boolean(trade)} /> Eligible for custom hampers</label>
+        <label className="editor-check"><input type="checkbox" name="hamper" defaultChecked={product?.hamper} disabled={!hasPackPrices} /> Eligible for custom hampers</label>
         {error && <p role="alert">{error}</p>}
         <div className="action-group">
           <button className="button gold" type="submit">{!admin && product?.status !== "Active" ? "Submit for review" : "Save product"}</button>

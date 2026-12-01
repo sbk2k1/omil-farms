@@ -797,5 +797,21 @@
         "shelfLife": "Made to keep",
         "hamper": false,
         "stock": "Limited"
+    },
+    {
+        "id": "patterned-khasi-shawl",
+        "name": "Patterned Khasi Shawl",
+        "category": "Handicrafts",
+        "price": 0,
+        "packs": [],
+        "origin": "Meghalaya",
+        "badges": [],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/patterned-khasi-shawl.jpeg",
+        "description": "A Khasi shawl with a repeating burgundy and mustard pattern and long, two-tone fringe.",
+        "uses": "Drape over the shoulders or wrap around the neck.",
+        "shelfLife": "",
+        "hamper": false,
+        "stock": "By inquiry"
     }
 ]

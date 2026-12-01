@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { canBuy, money, tradeInquiry, type Product } from "@/lib/omil";
+import { canBuy, money, tradeInquiry, whatsappProductInquiry, type Product } from "@/lib/omil";
 import { useStore } from "./store-provider";
 
 export function ProductDetails({ product, quick = false, onAdd }: { product: Product; quick?: boolean; onAdd?: () => void }) {
@@ -26,9 +26,11 @@ export function ProductDetails({ product, quick = false, onAdd }: { product: Pro
         <dl>
           <div><dt>Origin</dt><dd>{product.origin}</dd></div>
           <div><dt>Suggested uses</dt><dd>{product.uses}</dd></div>
-          <div><dt>Shelf life</dt><dd>{product.shelfLife}</dd></div>
+          {product.shelfLife && <div><dt>Shelf life</dt><dd>{product.shelfLife}</dd></div>}
         </dl>
-        {product.trade ? <Link className="button gold" href={tradeInquiry(product)}>Request a trade quote →</Link> : (
+        {product.trade ? <Link className="button gold" href={tradeInquiry(product)}>Request a trade quote →</Link> : product.stock === "By inquiry" ? (
+          <a className="button gold" href={whatsappProductInquiry(product)}>Ask about price and availability</a>
+        ) : (
           <>
             <fieldset className="product-packs">
               <legend className="field-label">Pack size</legend>

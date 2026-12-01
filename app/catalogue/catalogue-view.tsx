@@ -11,6 +11,7 @@ import styles from "./catalogue.module.css";
 type SpecialFilter = "gi" | "rare" | "hamper";
 type SortOption = "featured" | "price-low" | "price-high" | "name";
 
+const featuredProductId = "patterned-khasi-shawl";
 const specialFinds: { id: SpecialFilter; label: string; matches: (product: Product) => boolean }[] = [
   { id: "gi", label: "GI Tagged", matches: product => product.badges.some(badge => /gi tag/i.test(badge)) },
   { id: "rare", label: "Rare NE Spice", matches: product => product.badges.some(badge => /rare ne spice/i.test(badge)) },
@@ -45,7 +46,7 @@ export function CatalogueView({ collection }: { collection?: keyof typeof collec
       if (sort === "name") return a.name.localeCompare(b.name);
       if (sort === "price-low") return (a.price || Number.MAX_SAFE_INTEGER) - (b.price || Number.MAX_SAFE_INTEGER);
       if (sort === "price-high") return (b.price || -1) - (a.price || -1);
-      return 0;
+      return Number(b.id === featuredProductId) - Number(a.id === featuredProductId);
     });
   })();
 

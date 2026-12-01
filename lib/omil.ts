@@ -99,6 +99,11 @@ export function tradeInquiry(product: Product) {
   return `/bulk-export?interest=${interest}&product=${encodeURIComponent(product.name)}`;
 }
 
+export function whatsappProductInquiry(product: Product) {
+  const message = `Hello, I'd like to ask about the price and availability of the ${product.name}.`;
+  return `https://wa.me/${demo.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
 export function getCollaboratorOrders(orders: Order[]) {
   return orders.flatMap(order => {
     const lines = order.items.flatMap(item => {
