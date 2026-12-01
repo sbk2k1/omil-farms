@@ -1,0 +1,142 @@
+# Project Prompt: Omil Farms B2B/B2C Marketplace & Corporate Hamper Platform
+
+## 1. Project Overview & Business Context
+Build a full-stack, responsive marketplace web application for **Omil Farms (Estd. 2020)**, a Shillong, Meghalaya-based natural produce aggregator, processor, and consumer brand. Omil Farms sources authentic produce directly from farmer clusters across Meghalaya and operates across three core revenue lines:
+1. **Customizable Corporate & Artisanal Gift Hampers (Primary Revenue Driver):** Curated hampers combining Omil Farms' own spices, honey, sticky rice, and fruit candies with partner/collaborator products (e.g., Meghalaya herbal teas, framed Khasi handicrafts, and souvenirs).
+2. **Bulk & Retail Catalogue Orders:** Direct-to-consumer and B2B bulk sales of Meghalaya spices, honey, sticky rice, and candies.
+3. **Domestic & Export Trade:** Fresh Meghalaya pineapple for domestic bulk buyers and **canned pineapple (export-only)** processed at a Shillong fruit processing facility, alongside bulk spice exports.
+
+The platform must serve as a polished, trustworthy storefront that replaces manual Instagram/WhatsApp ordering, highlights Meghalaya's geographical heritage, and supports multi-vendor collaboration.
+
+---
+
+## 2. Brand Identity & Visual Design
+- **Aesthetic:** Earthy, artisanal, and premium—inspired by the hills of Meghalaya.
+- **Color Palette:** Deep forest green (primary), vibrant Lakadong turmeric gold/amber (accent), warm kraft/linen off-white (backgrounds), and charcoal (text).
+- **Trust & Compliance Markers:** Include clean visual spaces for FSSAI license numbers, GI-tag authenticity badges, harvest origin (e.g., West Jaintia Hills, Ri-Bhoi, Garo Hills), shelf-life/best-before info, and 100% farmer-cluster sourcing.
+- **Copywriting Rule:** Keep product wellness descriptions FSSAI-compliant (focus on culinary profile, natural antioxidants, traditional use, and origin—avoid unverified medical/disease-cure claims).
+
+---
+
+## 3. User Personas & Role-Based Access Control (RBAC)
+Implement a role-switcher (for demo/testing) and full authentication supporting three distinct personas:
+
+### A. Customer (Retail, Corporate Gifting, & Bulk/Export Buyers)
+- Browse the full catalogue with filters (Category, Seller Type, Special Badges, Pack Size, Domestic vs. Export).
+- View rich **Product Description Modals** for every SKU.
+- Build custom hampers using the interactive **Hamper Builder**.
+- Add retail items, pre-curated hampers, or custom hampers to the Cart.
+- Submit **Bulk / Corporate / Export RFQ (Request for Quote)** inquiries.
+- Manage saved addresses, order history, saved custom hampers, and quote statuses in their Profile.
+
+### B. Omil Admin (Super Admin)
+- Full CRUD access to Omil Farms' own product catalogue (including pricing tiers, pack sizes, stock, badges, and export availability).
+- **Collaborator Management:** Onboard new collaborator brands, approve/reject collaborator product listings, and set commission/consignment visibility.
+- **Hamper Configuration:** Manage hamper tiers (Small, Standard, Big, Premium), packaging options, base packaging costs, and slot rules (2, 5, 10 pieces).
+- **Order & RFQ Management:** View and update status of retail orders, corporate hamper orders, and domestic/export bulk inquiries.
+
+### C. Collaborator Admin (Onboarded by Omil Farms)
+- Restricted portal for verified local partners (e.g., Meghalaya tea estates, Khasi handicraft artisans).
+- **Edit Catalogue Page:** Add, edit, or toggle stock for *only their own* products (new items can be flagged as "Pending Omil Approval").
+- View orders and hamper inclusions where their products were selected, along with payout/settlement summaries.
+
+---
+
+## 4. Core Features & Interactive Flows
+
+### A. Product Badging System
+Every product card and modal must display clear, color-coded badges where applicable:
+- **Origin / Authenticity Badges:** `GI Tag: Meghalaya` (e.g., Lakadong Turmeric), `Rare NE Spice` (e.g., Schezwan Pepper, Long Pepper, Cubeb), `Farmer Cluster Sourced`.
+- **Seller Badges:** `Sold by Omil Farms` vs. `Sold by Collaborator: [Brand Name]`.
+- **Trade Badges:** `Bulk Available`, `Export Only (Canned)` (for canned pineapple), `Domestic Only (Fresh)`.
+
+### B. Product Description Modal
+Clicking any product card opens a detailed modal (without losing scroll position) displaying:
+- High-res product image gallery and all applicable badges.
+- Origin story (e.g., district/cluster in Meghalaya, traditional sun-drying method, curcumin % for Lakadong).
+- Interactive Pack Size selector (e.g., 50g / 100g / 200g / 500g) with dynamic price and ₹/kg display.
+- Key culinary uses, ingredients, shelf life, and FSSAI-safe wellness highlights.
+- Action buttons: `Add to Cart`, `Add to Bulk Inquiry`, or `Include in Custom Hamper`.
+
+### C. Interactive Custom Hamper Builder (Flagship Feature)
+A step-by-step visual builder with a live sticky summary sidebar (showing selected items, remaining slots, and real-time price):
+- **Step 1: Choose Hamper Type (Packaging & Tier)**
+  - `Small` (e.g., Red/Maroon Tulle-Wrapped Tray)
+  - `Standard` (e.g., Wooden Tray with Checked Cloth Wrap or 6-Jar Gift Box)
+  - `Big` (e.g., Cream-Wrapped Artisanal Wicker Basket)
+  - `Premium` (e.g., Luxury Wicker Basket with Souvenir/Handicraft Upgrade & Custom Corporate Branding)
+- **Step 2: Choose Capacity / Piece Count**
+  - Select **2 pieces**, **5 pieces**, or **10 pieces** (dynamically enforces slot limits and shows visual slot placeholders like `3 of 5 slots filled`).
+- **Step 3: Fill the Hamper**
+  - Browse a filtered, hamper-eligible catalogue of smaller pack sizes (50g/100g jars, honey, candies, collaborator teas, mini souvenirs).
+  - Filter by `Omil Farms` or `Collaborator Items` and by category (Spices, Honey, Tea, Candy, Handicrafts).
+  - Click `+` to fill a slot; click `i` to open the Product Description Modal.
+- **Step 4: Corporate & Gift Personalization**
+  - Add a custom gift note, upload a corporate logo (for branded sleeve/card), and select quantity (e.g., 1 hamper for personal gifting, or 10–500+ hampers with tiered corporate bulk discounts).
+- **Step 5: Action**
+  - `Add Custom Hamper to Cart` (for immediate checkout) OR `Request Corporate Quote` (for high-volume orders).
+
+---
+
+## 5. Required Sitemap & Pages
+
+### Customer-Facing Pages
+1. **Home Page (`/`):** Hero banner featuring Meghalaya's hills and Lakadong Turmeric, quick-entry CTA to the **Custom Hamper Builder**, featured GI-tagged & rare spices, "How Our Farmer Clusters Work" section, and B2B/Export highlight banner.
+2. **Catalogue Page (`/catalogue`):** Main storefront for retail and bulk browsing. Sidebar/top filters (Category, Seller: Omil vs. Collaborator, Badges, Price Range, Domestic/Export), search bar, sort options, and grid of product cards that open the **Description Modal**.
+3. **Hamper Builder Page (`/hamper-builder`):** The interactive 4-step custom hamper configurator (Type -> Size [2, 5, 10] -> Fill Items -> Personalize) plus a tab/section for **Pre-Curated Hampers** (ready-to-buy ₹700–₹3,500 hampers).
+4. **Bulk & Export Inquiry Page (`/bulk-export`):** Dedicated B2B portal for wholesale spice orders, domestic fresh pineapple, and export-only canned pineapple. Includes MOQ (Minimum Order Quantity) indicators, export documentation checklist (FSSAI, APEDA, GI), and a multi-SKU RFQ form.
+5. **Cart & Checkout Page (`/cart`, `/checkout`):** Supports mixed carts (individual catalogue items + custom hampers with expandable item breakdowns + pre-curated hampers). Includes domestic shipping estimator, GST invoice toggle for corporate buyers, and Order Confirmation.
+6. **Customer Profile Page (`/profile`):** Tabs for Order History, Saved Custom Hampers (with 1-click reorder), Bulk/Corporate Quote Statuses, and Saved Addresses/GST details.
+7. **About & Farmer Clusters Page (`/about`):** Omil Farms' story (founded 2020 in Shillong by Alfae Dayan Marbaniang), sustainable agriculture mission, Meghalaya sourcing map/clusters, and Contact details (Shillong address, phone, email, WhatsApp/Instagram links).
+
+### Admin & Partner Pages
+8. **Omil Admin Dashboard (`/admin`):** KPI overview (Total Revenue, Hamper vs. Bulk Split, Pending RFQs, Active Collaborators), Order & RFQ management table, and Collaborator Onboarding/Approval queue.
+9. **Collaborator Portal Dashboard (`/collaborator`):** Overview of collaborator's listed SKUs, how many hampers included their products, and order fulfillment status.
+10. **Edit Catalogue Page (`/admin/catalogue` & `/collaborator/catalogue`):** Shared, role-scoped inventory manager. Allows creating/editing products, uploading images, setting multi-pack pricing (50g/100g/200g/500g), toggling `Hamper Eligible`, assigning badges (`GI Tag`, `Rare NE Spice`, `Export Only`), and managing stock.
+
+---
+
+## 6. Seed Data (Use Real Omil Farms 2026 Catalogue)
+Pre-populate the database/mock state with these authentic products:
+- **Powdered Spices (Omil Farms):**
+  - *Lakadong Turmeric Powder* (`GI Tag: Meghalaya`, 6%–7.6% curcumin) — 100g: ₹70 | 200g: ₹120 | 500g: ₹300
+  - *Ginger Powder* — 100g: ₹120 | 200g: ₹220 | 500g: ₹600
+  - *Cinnamon Powder* — 100g: ₹120 | 200g: ₹220 | 500g: ₹600
+  - *Lakadong Latte Mix* (Turmeric, Ginger, Black Pepper) — 100g: ₹120
+  - *Black Pepper Powder* — 100g: ₹200
+  - *Chilli Powder* & *Chilli Flakes* (Ri-Bhoi, Jaintia & Garo Hills) — 100g: ₹70 each
+- **Whole Spices (Omil Farms):**
+  - *Black Peppercorn* — 100g: ₹130
+  - *Schezwan Pepper* (`Rare NE Spice`) — 50g: ₹200
+  - *Wild Medicinal (Long) Pepper* (`Rare NE Spice`) — 50g: ₹150
+  - *Kabab Chini / Cubeb* (`Rare NE Spice`) — 50g: ₹200
+  - *Perilla Seeds* — 100g: ₹70
+  - *Black Sesame Seeds* — 100g: ₹70
+  - *Dried Lakadong Slices* (`GI Tag: Meghalaya`) — 100g: ₹60
+  - *Dried Ginger Slices* — 100g: ₹120
+  - *Cinnamon Sticks* — 100g: ₹120
+  - *Large Black Cardamom* — 100g: ₹250 (sample)
+- **Honey (Omil Farms):**
+  - *Wild Forest Honey* — 50g: ₹50 | 100g: ₹140 | 250g: ₹350
+  - *Mandarin Honey* & *Litchi Honey* — 100g: ₹160 (expandable range)
+- **Sticky Rice (Omil Farms):**
+  - *White Sticky Rice* (500g: ₹100), *Red Sticky Rice* (500g: ₹100), *Black Sticky Rice* (500g: ₹150)
+- **Fruit Candies (Omil Farms):**
+  - *Ginger, Gooseberry, Wild Apple, Sweet Pineapple, Spicy Pineapple* — 50g each: ₹90
+- **Fresh & Export Produce (Omil Farms):**
+  - *Fresh Meghalaya Pineapple* (`Domestic Bulk Only`) — Bulk RFQ
+  - *Canned Meghalaya Pineapple* (`Export Only`, processed at Shillong unit) — Export RFQ
+- **Collaborator Products (Sample Partner Brands):**
+  - *Meghalaya Herbal & Traditional Tea* (`Sold by Collaborator: Khasi Hills Tea Co.`) — 100g: ₹280 (Hamper Eligible)
+  - *Shillong Souvenir Plate* (`Sold by Collaborator: Meghalaya Crafts`) — ₹350 (Hamper Eligible)
+  - *Framed Khasi Musical Instruments* (`Sold by Collaborator: Meghalaya Crafts`) — ₹2,500
+  - *Framed Khasi Bamboo Shield with Arrows* (`Sold by Collaborator: Meghalaya Crafts`) — ₹3,800
+- **Pre-Curated Hampers:**
+  - *Small Tulle Tray Hamper* (₹700), *6-Jar Spice Discovery Box* (₹800), *Maroon Tulle Tray* (₹1,200), *Wooden Tray Checked Wrap* (₹1,500), *Artisanal Wicker Basket* (₹2,500), *Grand Meghalaya Corporate Basket* (₹3,500).
+
+---
+
+## 7. Technical & UX Requirements
+- **Responsive Design:** Mobile-first layout so corporate buyers on desktop and tourist/retail buyers on mobile have a seamless experience.
+- **State Persistence:** Persist cart items, custom hampers in progress, and admin catalogue edits in local state/database so changes made in the **Edit Catalogue Page** immediately reflect on the **Catalogue Page** and **Hamper Builder**.
+- **Demo Mode Banner:** Include a subtle top bar allowing reviewers to switch seamlessly between `Customer View`, `Omil Admin View`, and `Collaborator Admin View` to test all three personas without needing separate logins.

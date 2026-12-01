@@ -1,0 +1,801 @@
+[
+    {
+        "id": "lakadong-turmeric",
+        "name": "Lakadong Turmeric Powder",
+        "category": "Powdered spices",
+        "price": 70,
+        "packs": [
+            [
+                "100g",
+                70
+            ],
+            [
+                "200g",
+                120
+            ],
+            [
+                "500g",
+                300
+            ]
+        ],
+        "origin": "West Jaintia Hills",
+        "badges": [
+            "GI Tag: Meghalaya",
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/lakadong-turmeric.jpeg",
+        "description": "Vivid golden turmeric from Lakadong farmer clusters, naturally sun-dried and finely milled.",
+        "uses": "Finish curries, warm drinks and everyday cooking.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "wild-honey",
+        "name": "Wild Forest Honey",
+        "category": "Honey",
+        "price": 50,
+        "packs": [
+            [
+                "50g",
+                50
+            ],
+            [
+                "100g",
+                140
+            ],
+            [
+                "250g",
+                350
+            ]
+        ],
+        "origin": "Meghalaya forest clusters",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/wild-forest-honey.jpeg",
+        "description": "A richly aromatic honey gathered from Meghalaya forest landscapes.",
+        "uses": "Drizzle over toast, tea or desserts.",
+        "shelfLife": "18 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "schezwan-pepper",
+        "name": "Schezwan Pepper",
+        "category": "Whole spices",
+        "price": 200,
+        "packs": [
+            [
+                "50g",
+                200
+            ]
+        ],
+        "origin": "East Khasi Hills",
+        "badges": [
+            "Rare NE Spice",
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/schezwan-pepper.jpeg",
+        "description": "An electric, citrus-led Himalayan pepper prized for its lively, tingling finish.",
+        "uses": "Add to stir-fries, chilli oil and marinades.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "ginger-powder",
+        "name": "Ginger Powder",
+        "category": "Powdered spices",
+        "price": 120,
+        "packs": [
+            [
+                "100g",
+                120
+            ],
+            [
+                "200g",
+                220
+            ],
+            [
+                "500g",
+                600
+            ]
+        ],
+        "origin": "Ri-Bhoi Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/ginger-powder.jpeg",
+        "description": "Fragrant Meghalaya ginger, dried at origin and ground in small batches.",
+        "uses": "Bakes, masala chai and spice rubs.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "latte-mix",
+        "name": "Lakadong Latte Mix",
+        "category": "Powdered spices",
+        "price": 120,
+        "packs": [
+            [
+                "100g",
+                120
+            ]
+        ],
+        "origin": "West Jaintia Hills",
+        "badges": [
+            "GI Tag: Meghalaya"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/lakadong-latte.jpeg",
+        "description": "A comforting blend of Lakadong turmeric, ginger and black pepper.",
+        "uses": "Whisk into warm milk or plant-based drinks.",
+        "shelfLife": "9 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "black-rice",
+        "name": "Black Sticky Rice",
+        "category": "Sticky rice",
+        "price": 150,
+        "packs": [
+            [
+                "500g",
+                150
+            ]
+        ],
+        "origin": "Garo Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/black-sticky-rice.jpeg",
+        "description": "A deeply coloured heritage sticky rice with a satisfying, nutty character.",
+        "uses": "Desserts, rice bowls and festive meals.",
+        "shelfLife": "9 months",
+        "hamper": false,
+        "stock": "In stock"
+    },
+    {
+        "id": "pineapple-candy",
+        "name": "Spicy Pineapple Candy",
+        "category": "Fruit candies",
+        "price": 90,
+        "packs": [
+            [
+                "50g",
+                90
+            ]
+        ],
+        "origin": "Ri-Bhoi",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/spicy-pineapple-candy.jpeg",
+        "description": "A bright, chewy Meghalaya pineapple confection with a savoury chilli lift.",
+        "uses": "A travel-friendly sweet snack.",
+        "shelfLife": "6 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "long-pepper",
+        "name": "Wild Medicinal Long Pepper",
+        "category": "Whole spices",
+        "price": 150,
+        "packs": [
+            [
+                "50g",
+                150
+            ]
+        ],
+        "origin": "Meghalaya hill forests",
+        "badges": [
+            "Rare NE Spice",
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/long-pepper.jpeg",
+        "description": "A long, aromatic pepper with gentle warmth and a complex woodland aroma.",
+        "uses": "Broths, pickles and slow-cooked dishes.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "herbal-tea",
+        "name": "Meghalaya Herbal & Traditional Tea",
+        "category": "Tea",
+        "price": 280,
+        "packs": [
+            [
+                "100g",
+                280
+            ]
+        ],
+        "origin": "Khasi Hills",
+        "badges": [
+            "Hamper Favourite"
+        ],
+        "seller": "Khasi Hills Tea Co.",
+        "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=85",
+        "description": "A gentle, fragrant tea from a trusted Meghalaya collaborator.",
+        "uses": "Brew slowly and serve without milk.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "souvenir-plate",
+        "name": "Shillong Souvenir Plate",
+        "category": "Handicrafts",
+        "price": 350,
+        "packs": [
+            [
+                "One piece",
+                350
+            ]
+        ],
+        "origin": "Shillong",
+        "badges": [
+            "Hamper Favourite"
+        ],
+        "seller": "Meghalaya Crafts",
+        "image": "/images/catalogue/shillong-souvenir-plate.png",
+        "description": "A hand-finished keepsake that gives any gift a lasting sense of place.",
+        "uses": "Display or add to premium gifting.",
+        "shelfLife": "Made to keep",
+        "hamper": true,
+        "stock": "Limited"
+    },
+    {
+        "id": "fresh-pineapple",
+        "name": "Fresh Meghalaya Pineapple",
+        "category": "Fresh produce",
+        "price": 0,
+        "packs": [
+            [
+                "Bulk RFQ",
+                0
+            ]
+        ],
+        "origin": "Ri-Bhoi & Garo Hills",
+        "badges": [
+            "Domestic Only (Fresh)",
+            "Bulk Available"
+        ],
+        "seller": "Omil Farms",
+        "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=1000&q=85",
+        "description": "Seasonal fresh pineapple for domestic trade buyers.",
+        "uses": "Available by wholesale inquiry.",
+        "shelfLife": "Seasonal",
+        "hamper": false,
+        "stock": "By inquiry",
+        "trade": "domestic"
+    },
+    {
+        "id": "canned-pineapple",
+        "name": "Canned Meghalaya Pineapple",
+        "category": "Export produce",
+        "price": 0,
+        "packs": [
+            [
+                "Export RFQ",
+                0
+            ]
+        ],
+        "origin": "Shillong processing unit",
+        "badges": [
+            "Export Only (Canned)",
+            "Bulk Available"
+        ],
+        "seller": "Omil Farms",
+        "image": "https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?auto=format&fit=crop&w=1000&q=85",
+        "description": "Value-added Meghalaya pineapple prepared for export procurement.",
+        "uses": "Available by export inquiry.",
+        "shelfLife": "By batch",
+        "hamper": false,
+        "stock": "By inquiry",
+        "trade": "export"
+    },
+    {
+        "id": "cinnamon-powder",
+        "name": "Cinnamon Powder",
+        "category": "Powdered spices",
+        "price": 120,
+        "packs": [
+            [
+                "100g",
+                120
+            ],
+            [
+                "200g",
+                220
+            ],
+            [
+                "500g",
+                600
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/cinnamon-powder.jpeg",
+        "description": "Warm, sweet cinnamon milled for an aromatic everyday pantry.",
+        "uses": "Baking, chai and savoury spice blends.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "black-pepper-powder",
+        "name": "Black Pepper Powder",
+        "category": "Powdered spices",
+        "price": 200,
+        "packs": [
+            [
+                "100g",
+                200
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/black-pepper-powder.jpeg",
+        "description": "Freshly milled black pepper with a clean, lively bite.",
+        "uses": "Season soups, sauces and salads.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "chilli-powder",
+        "name": "Chilli Powder",
+        "category": "Powdered spices",
+        "price": 70,
+        "packs": [
+            [
+                "100g",
+                70
+            ]
+        ],
+        "origin": "Ri-Bhoi, Jaintia & Garo Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/chilli-powder.jpeg",
+        "description": "Cluster-grown and sun-dried chilli with an honest warmth.",
+        "uses": "Curries, marinades and chutneys.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "chilli-flakes",
+        "name": "Chilli Flakes",
+        "category": "Powdered spices",
+        "price": 70,
+        "packs": [
+            [
+                "100g",
+                70
+            ]
+        ],
+        "origin": "Ri-Bhoi, Jaintia & Garo Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/chilli-flakes.jpeg",
+        "description": "Sun-dried chilli flakes for bright heat and texture.",
+        "uses": "Pizza, eggs and chilli oil.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "peppercorn",
+        "name": "Black Peppercorn",
+        "category": "Whole spices",
+        "price": 130,
+        "packs": [
+            [
+                "100g",
+                130
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/black-peppercorn.jpeg",
+        "description": "Whole peppercorns packed for freshest grinding.",
+        "uses": "Grind just before serving.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "cubeb",
+        "name": "Kabab Chini / Cubeb",
+        "category": "Whole spices",
+        "price": 200,
+        "packs": [
+            [
+                "50g",
+                200
+            ]
+        ],
+        "origin": "Meghalaya hill forests",
+        "badges": [
+            "Rare NE Spice"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/cubeb.jpeg",
+        "description": "A rare, aromatic pepper with an intriguing cool finish.",
+        "uses": "Slow braises and regional masalas.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "perilla",
+        "name": "Perilla Seeds",
+        "category": "Whole spices",
+        "price": 70,
+        "packs": [
+            [
+                "100g",
+                70
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Rare NE Spice",
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/perilla-seeds.jpeg",
+        "description": "Nutty seeds integral to Northeast cooking traditions.",
+        "uses": "Toast for chutneys, salads and rice dishes.",
+        "shelfLife": "10 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "black-sesame",
+        "name": "Black Sesame Seeds",
+        "category": "Whole spices",
+        "price": 70,
+        "packs": [
+            [
+                "100g",
+                70
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/black-sesame.jpeg",
+        "description": "Rich, toasty black sesame from regional farmer clusters.",
+        "uses": "Finish salads, sweets and savoury sauces.",
+        "shelfLife": "10 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "dried-lakadong",
+        "name": "Dried Lakadong Slices",
+        "category": "Whole spices",
+        "price": 60,
+        "packs": [
+            [
+                "100g",
+                60
+            ]
+        ],
+        "origin": "West Jaintia Hills",
+        "badges": [
+            "GI Tag: Meghalaya"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/dried-lakadong.jpeg",
+        "description": "Sun-dried slices of prized Lakadong turmeric.",
+        "uses": "Infuse in broths or grind fresh.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "dried-ginger",
+        "name": "Dried Ginger Slices",
+        "category": "Whole spices",
+        "price": 120,
+        "packs": [
+            [
+                "100g",
+                120
+            ]
+        ],
+        "origin": "Ri-Bhoi Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/dried-ginger.jpeg",
+        "description": "Fragrant ginger slices, dried slowly at origin.",
+        "uses": "Steep in tea or use in a broth.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "cinnamon-sticks",
+        "name": "Cinnamon Sticks",
+        "category": "Whole spices",
+        "price": 120,
+        "packs": [
+            [
+                "100g",
+                120
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/cinnamon-sticks.jpeg",
+        "description": "Sweet whole cinnamon for a slow release of flavour.",
+        "uses": "Tea, desserts and slow cooking.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "cardamom",
+        "name": "Large Black Cardamom",
+        "category": "Whole spices",
+        "price": 250,
+        "packs": [
+            [
+                "100g",
+                250
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "https://images.unsplash.com/photo-1599909533617-4f0c6124e13d?auto=format&fit=crop&w=1000&q=85",
+        "description": "Smoky, generously sized black cardamom pods.",
+        "uses": "Rice, stews and aromatic masalas.",
+        "shelfLife": "12 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "mandarin-honey",
+        "name": "Mandarin Honey",
+        "category": "Honey",
+        "price": 160,
+        "packs": [
+            [
+                "100g",
+                160
+            ]
+        ],
+        "origin": "Meghalaya citrus belt",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=1000&q=85",
+        "description": "A floral honey with gentle citrus character.",
+        "uses": "Toast, tea and gifting.",
+        "shelfLife": "18 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "litchi-honey",
+        "name": "Litchi Honey",
+        "category": "Honey",
+        "price": 160,
+        "packs": [
+            [
+                "100g",
+                160
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=1000&q=85",
+        "description": "A light, fragrant seasonal honey.",
+        "uses": "Tea, yoghurt and desserts.",
+        "shelfLife": "18 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "white-rice",
+        "name": "White Sticky Rice",
+        "category": "Sticky rice",
+        "price": 100,
+        "packs": [
+            [
+                "500g",
+                100
+            ]
+        ],
+        "origin": "Garo Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/white-sticky-rice.jpeg",
+        "description": "A soft, heritage sticky rice for everyday festive cooking.",
+        "uses": "Steam and serve with savoury dishes.",
+        "shelfLife": "9 months",
+        "hamper": false,
+        "stock": "In stock"
+    },
+    {
+        "id": "red-rice",
+        "name": "Red Sticky Rice",
+        "category": "Sticky rice",
+        "price": 100,
+        "packs": [
+            [
+                "500g",
+                100
+            ]
+        ],
+        "origin": "Garo Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/red-sticky-rice.jpeg",
+        "description": "A hearty red heritage rice with a nutty finish.",
+        "uses": "Rice bowls and festive meals.",
+        "shelfLife": "9 months",
+        "hamper": false,
+        "stock": "In stock"
+    },
+    {
+        "id": "ginger-candy",
+        "name": "Ginger Candy",
+        "category": "Fruit candies",
+        "price": 90,
+        "packs": [
+            [
+                "50g",
+                90
+            ]
+        ],
+        "origin": "Ri-Bhoi Hills",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/ginger-candy.jpeg",
+        "description": "A warm, chewy ginger sweet.",
+        "uses": "A pocket-sized sweet treat.",
+        "shelfLife": "6 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "gooseberry-candy",
+        "name": "Gooseberry Candy",
+        "category": "Fruit candies",
+        "price": 90,
+        "packs": [
+            [
+                "50g",
+                90
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/gooseberry-candy.jpeg",
+        "description": "Bright, tangy fruit candy made in small batches.",
+        "uses": "A pocket-sized sweet treat.",
+        "shelfLife": "6 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "wild-apple-candy",
+        "name": "Wild Apple Candy",
+        "category": "Fruit candies",
+        "price": 90,
+        "packs": [
+            [
+                "50g",
+                90
+            ]
+        ],
+        "origin": "Meghalaya",
+        "badges": [
+            "Farmer Cluster Sourced"
+        ],
+        "seller": "Omil Farms",
+        "image": "/images/catalogue/wild-apple-candy.jpeg",
+        "description": "A fruity regional confection with gentle sweetness.",
+        "uses": "A pocket-sized sweet treat.",
+        "shelfLife": "6 months",
+        "hamper": true,
+        "stock": "In stock"
+    },
+    {
+        "id": "framed-instruments",
+        "name": "Framed Khasi Musical Instruments",
+        "category": "Handicrafts",
+        "price": 2500,
+        "packs": [
+            [
+                "One piece",
+                2500
+            ]
+        ],
+        "origin": "Shillong",
+        "badges": [
+            "Hamper Favourite"
+        ],
+        "seller": "Meghalaya Crafts",
+        "image": "/images/catalogue/framed-instruments.jpeg",
+        "description": "A considered framed craft piece for elevated corporate gifting.",
+        "uses": "Display or premium gifting.",
+        "shelfLife": "Made to keep",
+        "hamper": true,
+        "stock": "Limited"
+    },
+    {
+        "id": "framed-shield",
+        "name": "Framed Khasi Bamboo Shield with Arrows",
+        "category": "Handicrafts",
+        "price": 3800,
+        "packs": [
+            [
+                "One piece",
+                3800
+            ]
+        ],
+        "origin": "Shillong",
+        "badges": [
+            "Hamper Favourite"
+        ],
+        "seller": "Meghalaya Crafts",
+        "image": "/images/catalogue/framed-shield.jpeg",
+        "description": "A statement piece from Meghalaya Crafts.",
+        "uses": "Display or premium gifting.",
+        "shelfLife": "Made to keep",
+        "hamper": false,
+        "stock": "Limited"
+    }
+]

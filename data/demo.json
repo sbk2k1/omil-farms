@@ -1,0 +1,71 @@
+{
+  "whatsappNumber": "918014401271",
+  "shipping": { "fee": 80, "freeFrom": 1500 },
+  "hamperTiers": [
+    { "name": "Small", "cost": 180, "description": "Tulle-wrapped tray" },
+    { "name": "Standard", "cost": 360, "description": "Gift box or wooden tray" },
+    { "name": "Big", "cost": 650, "description": "Artisanal wicker basket" },
+    { "name": "Premium", "cost": 1000, "description": "Wicker basket with branding" }
+  ],
+  "collaboratorAccount": "Khasi Hills Tea Co.",
+  "partners": [
+    { "name": "Khasi Hills Tea Co.", "commissionPercent": 15 },
+    { "name": "Meghalaya Crafts", "commissionPercent": 12 }
+  ],
+  "orders": [
+    {
+      "id": "OF-1026",
+      "date": "2026-10-18",
+      "customer": "Demo retail buyer",
+      "status": "Delivered",
+      "shipping": 80,
+      "items": [
+        { "id": "wild-honey-100g", "name": "Wild Forest Honey", "detail": "100g", "seller": "Omil Farms", "price": 140, "quantity": 4 }
+      ]
+    },
+    {
+      "id": "OF-1027",
+      "date": "2026-10-28",
+      "customer": "Demo gifting buyer",
+      "status": "Delivered",
+      "shipping": 0,
+      "items": [
+        { "id": "demo-small-hamper", "name": "Custom Small Hamper", "type": "hamper", "price": 600, "quantity": 8, "contents": [
+          { "name": "Meghalaya Herbal & Traditional Tea", "seller": "Khasi Hills Tea Co.", "price": 280 },
+          { "name": "Wild Forest Honey", "seller": "Omil Farms", "price": 140 }
+        ] }
+      ]
+    },
+    {
+      "id": "OF-1028",
+      "date": "2026-11-10",
+      "customer": "Demo corporate buyer",
+      "status": "Confirmed",
+      "shipping": 0,
+      "items": [
+        { "id": "demo-standard-hamper", "name": "Custom Standard Hamper", "type": "hamper", "price": 1760, "quantity": 12, "contents": [
+          { "name": "Meghalaya Herbal & Traditional Tea", "seller": "Khasi Hills Tea Co.", "price": 280 },
+          { "name": "Shillong Souvenir Plate", "seller": "Meghalaya Crafts", "price": 350 },
+          { "name": "Wild Forest Honey", "seller": "Omil Farms", "price": 350 },
+          { "name": "Lakadong Turmeric Powder", "seller": "Omil Farms", "price": 300 },
+          { "name": "Ginger Powder", "seller": "Omil Farms", "price": 120 }
+        ] }
+      ]
+    },
+    {
+      "id": "OF-1029",
+      "date": "2026-11-19",
+      "customer": "Demo pantry buyer",
+      "status": "Requested",
+      "shipping": 80,
+      "items": [
+        { "id": "lakadong-turmeric-100g", "name": "Lakadong Turmeric Powder", "detail": "100g", "seller": "Omil Farms", "price": 70, "quantity": 5 },
+        { "id": "herbal-tea-100g", "name": "Meghalaya Herbal & Traditional Tea", "detail": "100g", "seller": "Khasi Hills Tea Co.", "price": 280, "quantity": 2 }
+      ]
+    }
+  ],
+  "quotes": [
+    { "id": "RFQ-401", "date": "2026-11-14", "customer": "Demo wholesale buyer", "company": "Pine Pantry", "email": "", "interests": ["Bulk spices & pantry goods"], "quantity": "200 kg", "notes": "Lakadong turmeric", "status": "Quoted" },
+    { "id": "RFQ-402", "date": "2026-11-22", "customer": "Demo gifting buyer", "company": "Hill Studio", "email": "", "interests": ["Corporate hamper programme"], "quantity": "50 hampers", "notes": "Custom gift hampers", "status": "New" }
+  ]
+}

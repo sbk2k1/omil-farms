@@ -1,0 +1,6 @@
+[
+  {"id":"small-tray","name":"Small Tulle Tray Hamper","price":700,"note":"A bright, thoughtful introduction to Meghalaya.","type":"Small","image":"/images/catalogue/small-hamper.png"},
+  {"id":"discovery-box","name":"6-Jar Spice Discovery Box","price":800,"note":"A vivid pantry journey through the hills.","type":"Standard","image":"/images/catalogue/collection-hero.jpeg"},
+  {"id":"wooden-wrap","name":"Wooden Tray Checked Wrap","price":1500,"note":"An artisanal thank-you, ready to give.","type":"Big","image":"/images/catalogue/red-bow-hamper.jpeg"},
+  {"id":"corporate-basket","name":"Grand Meghalaya Corporate Basket","price":3500,"note":"Our most considered expression of place.","type":"Premium","image":"/images/catalogue/premium-hamper.jpeg"}
+]
